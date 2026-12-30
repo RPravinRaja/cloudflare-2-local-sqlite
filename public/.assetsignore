@@ -1,0 +1,29 @@
+# OS junk
+.DS_Store
+Thumbs.db
+[Dd]esktop.ini
+
+# Git metadata & placeholders
+.git
+.gitkeep
+
+# Dependencies, build, debug, and temp files
+node_modules/
+*.map
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# Accidental secrets
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+
+# Pages-only control files (unused by Workers Static Assets; _headers/_redirects stay active)
+_worker.js
+_routes.json

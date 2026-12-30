@@ -1,0 +1,38 @@
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
+  Strict-Transport-Security: max-age=31536000
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  X-Permitted-Cross-Domain-Policies: none
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Cross-Origin-Resource-Policy: same-origin
+  Cache-Control: no-cache, must-revalidate
+
+/*.svg
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'none'; sandbox
+  ! Cache-Control
+  Cache-Control: public, max-age=86400, must-revalidate
+
+/.well-known/apple-app-site-association
+  Content-Type: application/json
+
+/_app/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/fonts/*
+  ! Cache-Control
+  Cache-Control: public, max-age=604800, must-revalidate
+
+/assets/media/*
+  ! Cache-Control
+  Cache-Control: public, max-age=86400, must-revalidate
+
+/assets/data/*
+  ! Cache-Control
+  Cache-Control: public, max-age=300, must-revalidate
+
+/assets/docs/*
+  X-Robots-Tag: noindex, nofollow

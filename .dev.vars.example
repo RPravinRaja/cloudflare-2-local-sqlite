@@ -1,0 +1,3 @@
+# Copy to .dev.vars for local Wrangler secrets (git-ignored).
+# Tree 2 (cloudflare/2-local-sqlite) serves static assets only and requires no Worker secrets by default.
+# Add local-only Worker bindings or secrets here if you introduce a Worker entrypoint later.
