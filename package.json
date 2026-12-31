@@ -70,5 +70,8 @@
     "@sqlite.org/sqlite-wasm": "3.55.0-build1",
     "drizzle-orm": "0.45.4",
     "zod": "4.6.7"
+  },
+  "overrides": {
+    "ws": "^8.23.4"
   }
 }
