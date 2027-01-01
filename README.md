@@ -56,4 +56,4 @@ Upgrade to `cloudflare/3-backend-server` to add a stateless Cloudflare Worker AP
 
 ## License
 
-[MIT](LICENSE) © 2026 Pravin Raja R
+[MIT](LICENSE) © 2027 Pravin Raja R
